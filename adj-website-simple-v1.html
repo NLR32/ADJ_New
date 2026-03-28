@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ADJ Strategies | Founder-Led Branding</title>
+  <meta name="description" content="ADJ Strategies is the founder-led branding studio for B2B founders, executives, and investors. We build authentic thought leadership that drives pipeline, hires, and investor trust.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    :root {
+      --bg:       #EDEDEA;
+      --text:     #1A1A1A;
+      --muted:    #6B6B6B;
+      --accent:   #2D4739;
+      --divider:  #D4D1CC;
+      --sepia:    #8B7355;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ── NAV ─────────────────────────────── */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      border-bottom: 1px solid var(--divider);
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-wordmark {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 22px;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      color: var(--text);
+    }
+
+    .nav-contact {
+      font-size: 14px;
+      color: var(--muted);
+      border-bottom: 1px solid var(--muted);
+      padding-bottom: 1px;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .nav-contact:hover { color: var(--text); border-color: var(--text); }
+
+    /* ── HERO ────────────────────────────── */
+    .hero {
+      padding: 80px 40px 72px;
+      border-bottom: 1px solid var(--divider);
+      max-width: 860px;
+    }
+
+    .hero-eyebrow {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: clamp(36px, 5.5vw, 62px);
+      font-weight: 400;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      margin-bottom: 28px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      color: var(--muted);
+      line-height: 1.75;
+      max-width: 600px;
+    }
+
+    /* ── LAYOUT ROWS ─────────────────────── */
+    .row {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 0;
+      border-bottom: 1px solid var(--divider);
+      padding: 48px 40px;
+      align-items: start;
+    }
+
+    .row-label {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      padding-top: 3px;
+    }
+
+    .row-content { min-width: 0; }
+
+    /* ── WHAT WE DO ──────────────────────── */
+    .what-text {
+      font-size: 16px;
+      color: var(--muted);
+      line-height: 1.8;
+      max-width: 640px;
+    }
+
+    /* ── HOW WE DO IT ────────────────────── */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 40px;
+    }
+
+    .service-name {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 20px;
+      font-weight: 400;
+      margin-bottom: 10px;
+    }
+
+    .service-desc {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.75;
+      font-style: italic;
+    }
+
+    /* ── RECENT WORK TABLE ───────────────── */
+    .work-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .work-table thead tr {
+      border-bottom: 1px solid var(--divider);
+    }
+
+    .work-table th {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      padding: 0 0 14px;
+      text-align: left;
+    }
+
+    .work-table th:last-child { text-align: right; width: 80px; }
+
+    .work-table tbody tr {
+      border-bottom: 1px solid var(--divider);
+    }
+    .work-table tbody tr:last-child { border-bottom: none; }
+
+    .work-table td {
+      padding: 20px 0;
+      font-size: 15px;
+      vertical-align: top;
+    }
+
+    .work-table td:first-child {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 16px;
+      font-style: italic;
+      color: var(--muted);
+      width: 200px;
+      padding-right: 24px;
+    }
+
+    .work-table td:nth-child(2) {
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+
+    .work-table td:last-child {
+      text-align: right;
+      font-size: 13px;
+    }
+
+    .tag-small {
+      display: inline-block;
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      border-radius: 2px;
+      padding: 2px 7px;
+      opacity: 0.75;
+    }
+
+    /* ── TESTIMONIAL ─────────────────────── */
+    .testimonial-wrap { max-width: 720px; }
+
+    .testimonial-quote {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: clamp(22px, 3vw, 28px);
+      font-style: italic;
+      line-height: 1.55;
+      color: var(--text);
+      margin-bottom: 28px;
+    }
+
+    .testimonial-attr {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .testimonial-attr strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .testimonial-divider {
+      border: none;
+      border-top: 1px solid var(--divider);
+      margin: 44px 0;
+    }
+
+    /* ── ABOUT ───────────────────────────── */
+    .about-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .about-text {
+      font-size: 16px;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    .about-text p + p { margin-top: 16px; }
+
+    .about-sig {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 20px;
+      color: var(--sepia);
+      margin-top: 24px;
+    }
+
+    .about-facts {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .fact {
+      padding-top: 20px;
+      border-top: 1px solid var(--divider);
+    }
+
+    .fact-val {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 28px;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .fact-lbl {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* ── INVESTORS ───────────────────────── */
+    .investors-note {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 24px;
+      font-style: italic;
+    }
+
+    .investor-grid {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .investor-item {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 16px;
+      color: var(--text);
+      opacity: 0.55;
+      padding: 6px 24px 6px 0;
+      letter-spacing: 0.03em;
+      transition: opacity 0.25s;
+    }
+    .investor-item:hover { opacity: 1; }
+
+    /* ── CTA ─────────────────────────────── */
+    .cta-row {
+      background: var(--accent);
+      padding: 72px 40px;
+    }
+
+    .cta-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .cta-text h2 {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 400;
+      color: white;
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .cta-text p {
+      font-size: 16px;
+      color: rgba(255,255,255,0.65);
+      max-width: 440px;
+      line-height: 1.7;
+    }
+
+    .cta-btn {
+      flex-shrink: 0;
+      display: inline-block;
+      padding: 14px 32px;
+      background: white;
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 500;
+      border-radius: 4px;
+      letter-spacing: 0.02em;
+      transition: opacity 0.2s;
+      white-space: nowrap;
+    }
+    .cta-btn:hover { opacity: 0.9; }
+
+    /* ── FOOTER ──────────────────────────── */
+    footer {
+      padding: 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid var(--divider);
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-left {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 18px;
+      color: var(--text);
+    }
+
+    .footer-right {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .footer-right a {
+      color: var(--muted);
+      border-bottom: 1px solid var(--divider);
+      padding-bottom: 1px;
+      margin-left: 24px;
+      transition: color 0.2s;
+    }
+    .footer-right a:hover { color: var(--text); }
+
+    /* ── CASE STUDY ──────────────────────── */
+    .cs-header { margin-bottom: 40px; }
+
+    .cs-eyebrow {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+
+    .cs-title {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: clamp(26px, 3.5vw, 36px);
+      font-weight: 400;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .cs-sub {
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 1.75;
+      max-width: 560px;
+    }
+
+    .cs-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      border: 1px solid var(--divider);
+      border-radius: 4px;
+      margin-bottom: 48px;
+      overflow: hidden;
+    }
+
+    .cs-stat {
+      padding: 24px 20px;
+      border-right: 1px solid var(--divider);
+    }
+    .cs-stat:last-child { border-right: none; }
+
+    .cs-stat-val {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 30px;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .cs-stat-lbl {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .cs-sections {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid var(--divider);
+    }
+
+    .cs-section-label {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--divider);
+    }
+
+    .cs-section-text {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    .cs-blockquote {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--divider);
+      font-family: 'EB Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 15px;
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .cs-blockquote-attr {
+      font-style: normal;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 8px;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .cs-results-label {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .cs-result-posts {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      border: 1px solid var(--divider);
+      border-radius: 4px;
+      overflow: hidden;
+      margin-bottom: 40px;
+    }
+
+    .cs-post {
+      padding: 20px 18px;
+      border-right: 1px solid var(--divider);
+    }
+    .cs-post:last-child { border-right: none; }
+
+    .cs-post-impressions {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 22px;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .cs-post-title {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.55;
+      margin-bottom: 8px;
+    }
+
+    .cs-post-reactions {
+      font-size: 11px;
+      color: var(--muted);
+      opacity: 0.7;
+    }
+
+    .cs-pull-quote {
+      padding: 40px 0 8px;
+      border-top: 1px solid var(--divider);
+    }
+
+    .cs-pull-quote blockquote {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: clamp(20px, 2.8vw, 26px);
+      font-style: italic;
+      color: var(--text);
+      line-height: 1.55;
+      max-width: 600px;
+      margin-bottom: 20px;
+    }
+
+    .cs-pull-attr {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .cs-pull-attr strong { color: var(--text); font-weight: 500; }
+
+    .cs-before-after {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      border: 1px solid var(--divider);
+      border-radius: 4px;
+      overflow: hidden;
+      margin: 40px 0;
+    }
+
+    .cs-before { background: #E0DDD8; padding: 24px; }
+    .cs-after  { background: var(--accent); color: white; padding: 24px; }
+
+    .cs-ba-label {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+      opacity: 0.6;
+    }
+
+    .cs-ba-item {
+      font-size: 13px;
+      line-height: 1.6;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(0,0,0,0.08);
+    }
+    .cs-after .cs-ba-item { border-bottom-color: rgba(255,255,255,0.12); }
+    .cs-before .cs-ba-item:last-child,
+    .cs-after  .cs-ba-item:last-child { border-bottom: none; }
+
+    /* ── RESPONSIVE ──────────────────────── */
+    @media (max-width: 860px) {
+      nav { padding: 16px 24px; }
+      .hero { padding: 56px 24px 56px; }
+      .row { grid-template-columns: 1fr; gap: 20px; padding: 40px 24px; }
+      .row-label { padding-top: 0; }
+      .services-grid { grid-template-columns: 1fr; gap: 32px; }
+      .about-inner { grid-template-columns: 1fr; gap: 40px; }
+      .cta-inner { flex-direction: column; align-items: flex-start; }
+      footer { padding: 32px 24px; }
+      .cs-stats { grid-template-columns: 1fr 1fr; }
+      .cs-stat { border-bottom: 1px solid var(--divider); }
+      .cs-sections { grid-template-columns: 1fr; gap: 32px; }
+      .cs-result-posts { grid-template-columns: 1fr 1fr; }
+      .cs-post { border-bottom: 1px solid var(--divider); }
+      .cs-before-after { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 600px) {
+      .work-table td:first-child { width: 110px; font-size: 14px; padding-right: 10px; }
+      .work-table td:nth-child(2) { font-size: 13px; }
+      .work-table th:last-child { width: 56px; }
+      .work-table td:last-child { width: 56px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="/" class="nav-logo">
+      <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0.5" y="0.5" width="35" height="35" rx="4" fill="#F5F1E8" stroke="#D4D1CC"/>
+        <line x1="0.5" y1="10" x2="35.5" y2="10" stroke="#D4D1CC" stroke-width="0.6"/>
+        <line x1="0.5" y1="19" x2="35.5" y2="19" stroke="#D4D1CC" stroke-width="0.6"/>
+        <line x1="0.5" y1="28" x2="35.5" y2="28" stroke="#D4D1CC" stroke-width="0.6"/>
+        <line x1="10" y1="0.5" x2="10" y2="35.5" stroke="#D4D1CC" stroke-width="0.6"/>
+        <line x1="19" y1="0.5" x2="19" y2="35.5" stroke="#D4D1CC" stroke-width="0.6"/>
+        <line x1="28" y1="0.5" x2="28" y2="35.5" stroke="#D4D1CC" stroke-width="0.6"/>
+        <path d="M 4 30 C 12 24, 20 14, 32 6" stroke="#2D4739" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <circle cx="4" cy="30" r="2.2" fill="#2D4739" opacity="0.4"/>
+        <circle cx="18" cy="17.5" r="2.8" fill="#2D4739" opacity="0.7"/>
+        <circle cx="32" cy="6" r="3.5" fill="#2D4739"/>
+      </svg>
+      <span class="nav-wordmark">ADJ Strategies</span>
+    </a>
+    <a href="mailto:andrew@adjstrategies.com" class="nav-contact">Contact</a>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <p class="hero-eyebrow">Escape Competition Through Authenticity</p>
+    <h1>The founder-led branding studio for high-growth teams.</h1>
+    <p>We work with B2B founders, executives, and investors who have something worth saying and no time to say it. Every engagement starts with deep interviews: we extract your sharpest thinking, write it in your voice, and publish it consistently. The result is a presence that earns deals, hires, and trust.</p>
+  </div>
+
+  <!-- WHAT WE DO -->
+  <div class="row">
+    <div class="row-label">What we do</div>
+    <div class="row-content">
+      <p class="what-text">We work with a small number of clients at a time, going deep on each one. We start by interviewing you, mapping your background, thesis, and point of view. Then we build the content, the positioning, and the narrative around what only you know. Think of us as your editorial thought partner and coach: we help you get past the cringe, find your genuine point of view, and build the habit of posting consistently. The goal is always the same: every word sounds exactly like you wrote it.</p>
+    </div>
+  </div>
+
+  <!-- HOW WE DO IT -->
+  <div class="row">
+    <div class="row-label">How we do it</div>
+    <div class="row-content">
+      <div class="services-grid">
+        <div>
+          <div class="service-name">Thought Leadership</div>
+          <p class="service-desc">Interview-led LinkedIn content in your voice: content pillars, a posting calendar, and a weekly cadence that builds authority without asking for more than 30 minutes of your time.</p>
+        </div>
+        <div>
+          <div class="service-name">Positioning</div>
+          <p class="service-desc">The strategic narrative that makes you legible to the right people: vision, ICP, tone, taglines, and the founder story that earns attention before a meeting is scheduled.</p>
+        </div>
+        <div>
+          <div class="service-name">Founder-Led Brand Strategy</div>
+          <p class="service-desc">The full brand playbook for founders who are the face of their company: competitive messaging, content architecture, channel strategy, and the through-line that connects everything you publish.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RECENT WORK -->
+  <div class="row">
+    <div class="row-label">Recent work</div>
+    <div class="row-content">
+      <table class="work-table">
+        <thead>
+          <tr>
+            <th>Client</th>
+            <th>Story</th>
+            <th>Type</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Civic media startup, Northeast</td>
+            <td>Building the subscription media brand where newsroom discipline meets reader loyalty.</td>
+            <td><span class="tag-small">Positioning</span></td>
+          </tr>
+          <tr>
+            <td>AI health platform, Series B</td>
+            <td>The conversational AI that answers the questions hospitals can't afford to staff for.</td>
+            <td><span class="tag-small">TL</span></td>
+          </tr>
+          <tr>
+            <td>SaaS monetization layer, Series A</td>
+            <td>Lets product teams ship pricing changes in a sprint cycle, not a quarter.</td>
+            <td><span class="tag-small">TL</span></td>
+          </tr>
+          <tr>
+            <td>Savings-first consumer fintech, Series A</td>
+            <td>Built around the idea that you should own what you buy before you buy it.</td>
+            <td><span class="tag-small">TL</span></td>
+          </tr>
+          <tr>
+            <td>Boutique B2B PR firm</td>
+            <td>Earns placements by matching story to journalist. No spray-and-pray pitching.</td>
+            <td><span class="tag-small">Positioning</span></td>
+          </tr>
+          <tr>
+            <td>Enterprise AI venture fund, $1B AUM</td>
+            <td>Investor content program for the team deploying one of the largest dedicated AI portfolios in the market.</td>
+            <td><span class="tag-small">TL</span></td>
+          </tr>
+          <tr>
+            <td>Early-stage VC, $850M fund, Israel</td>
+            <td>Investor thought leadership program for one of the country's most active early-stage funds, with a decade-plus track record backing B2B and fintech category leaders.</td>
+            <td><span class="tag-small">TL</span></td>
+          </tr>
+          <tr>
+            <td>Inclusive fintech, emerging markets</td>
+            <td>Bringing structured financial services to the consumers traditional banks haven't reached.</td>
+            <td><span class="tag-small">TL</span></td>
+          </tr>
+          <tr>
+            <td>Revenue management fintech</td>
+            <td>Finance infrastructure that gives teams real-time visibility into cash, contracts, and runway.</td>
+            <td><span class="tag-small">TL</span></td>
+          </tr>
+          <tr>
+            <td>Employee financial wellness platform</td>
+            <td>The benefit that helps workers track savings, pay down debt, and build net worth on a salary.</td>
+            <td><span class="tag-small">TL</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- FEATURED CASE STUDY: HYRO / ISRAEL KRUSH -->
+  <div class="row" id="case-study">
+    <div class="row-label">Featured Case Study</div>
+    <div class="row-content">
+
+      <div class="cs-header">
+        <p class="cs-eyebrow">Healthcare AI &middot; Series B &rarr; C &middot; CEO Thought Leadership</p>
+        <h2 class="cs-title">Israel Krush, CEO of Hyro<br><em style="font-weight:400;color:var(--muted);font-size:0.78em;">From 1,866 to 32,056 impressions per month.</em></h2>
+        <p class="cs-sub">Hyro helps large health systems automate patient interactions across scheduling, navigation, and access to care. Israel had a sharp point of view, a packed calendar of CIO roundtables, and nothing to show for it on LinkedIn. That changed in September 2025.</p>
+      </div>
+
+      <!-- Stats -->
+      <div class="cs-stats">
+        <div class="cs-stat">
+          <div class="cs-stat-val">+1,617%</div>
+          <div class="cs-stat-lbl">Monthly impressions<br>1,866 &rarr; 32,056</div>
+        </div>
+        <div class="cs-stat">
+          <div class="cs-stat-val">+1,556%</div>
+          <div class="cs-stat-lbl">Monthly engagements<br>43 &rarr; 712</div>
+        </div>
+        <div class="cs-stat">
+          <div class="cs-stat-val">56.4%</div>
+          <div class="cs-stat-lbl">Audience are senior decision-makers (VP+)</div>
+        </div>
+        <div class="cs-stat">
+          <div class="cs-stat-val">205K</div>
+          <div class="cs-stat-lbl">Annual impressions, 75,768 unique members reached</div>
+        </div>
+      </div>
+
+      <!-- Problem / Approach / Results — condensed -->
+      <div class="cs-sections">
+        <div>
+          <div class="cs-section-label">The Problem</div>
+          <p class="cs-section-text">Israel was showing up to CIO roundtables, speaking on panels, dropping insights that made executives lean forward. Almost none of it was reaching LinkedIn. Posting was sporadic &mdash; 0&ndash;1 times per month &mdash; and the account sat silent for months between milestones.</p>
+        </div>
+        <div>
+          <div class="cs-section-label">The Approach</div>
+          <p class="cs-section-text">ADJ built a content engine around Israel&rsquo;s actual thinking: deep interview sessions, roundtable notes, all-hands recordings, podcast archives. A four-pillar strategy rotated between founder stories, industry POV, customer proof, and honest takes on what&rsquo;s broken in healthcare AI.</p>
+        </div>
+        <div>
+          <div class="cs-section-label">The Results</div>
+          <p class="cs-section-text">Monthly impressions jumped from 781 to 37,972 in ADJ&rsquo;s first month. December 2025 peaked at 50,254. 205K annual impressions. 75,768 unique members reached. 56.4% of the audience holds senior decision-making authority &mdash; the exact buying committee evaluating Hyro in enterprise sales cycles.</p>
+        </div>
+      </div>
+
+      <a href="case-studies.html" style="display:inline-block;font-size:14px;color:var(--accent);border-bottom:1px solid var(--accent);padding-bottom:2px;margin-top:4px;">Read the full case study &rarr;</a>
+
+    </div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <div class="row">
+    <div class="row-label">What clients say</div>
+    <div class="row-content">
+      <div class="testimonial-wrap">
+
+        <p class="testimonial-quote">"Working with Andrew and ADJ Strategies led to immediate impact within mere weeks. The outcomes were tangible and measurable: it led to an inflow of relevant, qualified opportunities. I recommend him to anyone looking to become a more authoritative thought leader."</p>
+        <p class="testimonial-attr"><strong>Tomer Diari</strong>, General Partner, Aleph ($850M fund)</p>
+
+        <hr class="testimonial-divider">
+
+        <p class="testimonial-quote">"Andrew is the type of person you should be working with. His strategy is different. He understands how to build a brand the right way. Listen, I'm a cynical guy. I've gone down this route with people before. But the way Andrew thinks about positioning and brand-building is different: it's not just about ego, it's about real strategic value. He gets how this works."</p>
+        <p class="testimonial-attr"><strong>Michael Hershfield</strong>, Founder and CEO, Accrue</p>
+
+        <hr class="testimonial-divider">
+
+        <p class="testimonial-quote">"I&rsquo;m a big believer in marketing and brand &mdash; especially in the age of AI, where building a super technical product isn&rsquo;t that hard anymore. It&rsquo;s a lot about the partnership. That&rsquo;s why the personal brand is so important to me."</p>
+        <p class="testimonial-attr"><strong>Israel Krush</strong>, CEO &amp; Co-Founder, Hyro &middot; $95M raised &middot; 40+ health systems</p>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- BACKED BY -->
+  <div class="row">
+    <div class="row-label">Backed by</div>
+    <div class="row-content">
+      <p class="investors-note">Our clients are backed by firms including:</p>
+      <div class="investor-grid">
+        <span class="investor-item">Tiger Global</span>
+        <span class="investor-item">Insight Partners</span>
+        <span class="investor-item">Bessemer</span>
+        <span class="investor-item">Aleph</span>
+        <span class="investor-item">Sapphire</span>
+        <span class="investor-item">Entrée Capital</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <div class="row">
+    <div class="row-label">About</div>
+    <div class="row-content">
+      <div class="about-inner">
+        <div class="about-text">
+          <p>ADJ Strategies was founded by Andrew Jacobson, a writer who moved to Israel, learned investment banking at KPMG, and then spent years working directly with Michael Eisenberg at Aleph, one of Israel's leading early-stage funds.</p>
+          <p>What that experience taught him: the founders who win aren't always building the best product. They're the ones who can explain what they're doing and why it matters, to investors, customers, and candidates. Most don't. We fix that.</p>
+          <p>At any given time, we're working with a handful of clients. We go deep on each one. Our only standard: does this sound exactly like you wrote it?</p>
+          <p class="about-sig">Andrew Jacobson, Founder</p>
+        </div>
+        <div class="about-facts">
+          <div class="fact">
+            <div class="fact-val">Interview-led</div>
+            <div class="fact-lbl">Every piece of content starts with a real conversation. No two clients sound alike.</div>
+          </div>
+          <div class="fact">
+            <div class="fact-val">High signal</div>
+            <div class="fact-lbl">We optimize for depth and specificity. Clients routinely forget they didn't write the posts themselves.</div>
+          </div>
+          <div class="fact">
+            <div class="fact-val">30-60 min/week</div>
+            <div class="fact-lbl">That's the time commitment we ask for. Writing, scheduling, strategy: on us.</div>
+          </div>
+          <div class="fact">
+            <div class="fact-val">Calm process</div>
+            <div class="fact-lbl">Posts written in advance, approved before publishing. No surprises, no scrambling.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-row">
+    <div class="cta-inner">
+      <div class="cta-text">
+        <h2>Have something worth saying?</h2>
+        <p>We take on a small number of engagements at a time. If you're a founder, executive, or investor ready to build a presence that compounds, reach out.</p>
+      </div>
+      <a href="mailto:andrew@adjstrategies.com" class="cta-btn">Get in touch &rarr;</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-left">ADJ Strategies</div>
+    <div class="footer-right">
+      <a href="mailto:andrew@adjstrategies.com">andrew@adjstrategies.com</a>
+      <a href="https://linkedin.com/in/andrewdavidjacobson" target="_blank" rel="noopener">LinkedIn</a>
+      <span style="margin-left: 24px; color: var(--divider);">&copy;&nbsp;2026</span>
+    </div>
+  </footer>
+
+</body>
+</html>
