@@ -30,7 +30,7 @@
     -webkit-font-smoothing: antialiased;
     overflow-x: hidden;
   }
-
+ 
   /* NAV */
   nav {
     position: fixed; top: 0; left: 0; right: 0; z-index: 100;
@@ -70,7 +70,7 @@
     transition: background 0.2s;
   }
   .nav-cta:hover { background: var(--green2) !important; }
-
+ 
   /* HERO */
   .hero {
     min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr;
@@ -132,7 +132,7 @@
     color: var(--green); line-height: 1; margin-bottom: 10px;
   }
   .stat-label { font-size: 15px; font-weight: 300; color: var(--muted); line-height: 1.65; }
-
+ 
   /* TESTIMONIALS STRIP */
   .testimonials-strip { background: var(--green); overflow: hidden; }
   .testimonials-strip-inner { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
@@ -146,7 +146,7 @@
   .strip-quote strong { font-style: normal; font-weight: 500; }
   .strip-author { font-size: 14px; color: var(--warm); font-weight: 300; }
   .strip-author strong { color: var(--cream2); font-weight: 500; display: block; margin-bottom: 3px; }
-
+ 
   /* SECTIONS */
   .section-label {
     font-family: "Caveat", cursive; font-size: 24px; color: var(--sepia);
@@ -162,7 +162,7 @@
     font-size: 18px; font-weight: 300; color: var(--muted); line-height: 1.85;
     max-width: 640px; margin-bottom: 60px;
   }
-
+ 
   /* PHILOSOPHY */
   .philosophy-wrap { background: var(--green2); }
   .philosophy-inner {
@@ -193,7 +193,7 @@
     color: var(--cream2); margin-bottom: 14px; line-height: 1.35;
   }
   .phil-body { font-size: 16px; font-weight: 300; color: rgba(212,196,176,0.65); line-height: 1.85; }
-
+ 
   /* PACKAGES */
   .packages-wrap { background: var(--cream2); border-top: 1px solid var(--divider); border-bottom: 1px solid var(--divider); }
   .packages-inner { max-width: 1320px; margin: 0 auto; padding: 110px 60px; }
@@ -240,7 +240,7 @@
   .btn-card:hover { background: var(--green); color: var(--cream2); }
   .outcome-card.featured .btn-card { background: var(--warm); border-color: var(--warm); color: var(--green2); }
   .outcome-card.featured .btn-card:hover { background: var(--cream2); border-color: var(--cream2); }
-
+ 
   /* CHANNELS */
   .channels-wrap { background: var(--cream); border-bottom: 1px solid var(--divider); }
   .channels-inner { max-width: 1320px; margin: 0 auto; padding: 110px 60px; }
@@ -250,7 +250,7 @@
   .channel-platform { font-family: "Caveat", cursive; font-size: 20px; color: var(--sepia); margin-bottom: 10px; }
   .channel-name { font-family: "EB Garamond", serif; font-size: 24px; font-weight: 500; color: var(--green); margin-bottom: 10px; }
   .channel-desc { font-size: 15px; font-weight: 300; color: var(--muted); line-height: 1.75; }
-
+ 
   /* PROCESS */
   .process-wrap { background: var(--cream2); border-top: 1px solid var(--divider); }
   .process-inner { max-width: 1320px; margin: 0 auto; padding: 110px 60px; }
@@ -274,7 +274,7 @@
   .step-body { font-size: 16px; font-weight: 300; color: var(--muted); line-height: 1.85; margin-bottom: 14px; }
   .step-tools { display: flex; flex-wrap: wrap; gap: 7px; }
   .tool-chip { font-size: 12px; padding: 4px 12px; border: 1px solid var(--divider); border-radius: 2px; color: var(--muted); background: var(--cream); }
-
+ 
   /* VOICE EXTRACTION */
   .voice-wrap { background: var(--cream); border-top: 1px solid var(--divider); }
   .voice-inner { max-width: 1320px; margin: 0 auto; padding: 110px 60px; }
@@ -288,8 +288,8 @@
     padding-left: 18px; position: relative;
     font-family: "EB Garamond", serif; font-size: 17px;
   }
-  .interview-q-list li::before { content: "C"; position: absolute; left: 0; color: var(--sepia); }
-
+  .interview-q-list li::before { content: "—"; position: absolute; left: 0; color: var(--sepia); }
+ 
   /* FAQ */
   .faq-wrap { background: var(--cream2); border-top: 1px solid var(--divider); }
   .faq-inner { max-width: 1320px; margin: 0 auto; padding: 110px 60px; }
@@ -319,7 +319,7 @@
     font-family: "Caveat", cursive; font-size: 20px; color: var(--sepia);
     padding: 18px 32px 12px; border-bottom: 1px solid var(--divider); background: var(--cream);
   }
-
+ 
   /* CTA */
   .cta-wrap { background: var(--green2); position: relative; overflow: hidden; }
   .cta-wrap::before {
@@ -336,7 +336,7 @@
   .cta-inner h2 em { color: var(--warm); }
   .cta-inner .section-intro { color: rgba(212,196,176,0.75); max-width: 560px; margin: 0 auto 52px; }
   .cta-btn-row { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
-
+ 
   footer {
     background: var(--green2); padding: 40px 60px;
     display: flex; justify-content: space-between; align-items: center;
@@ -344,13 +344,13 @@
   }
   .footer-logo { font-family: "EB Garamond", serif; font-size: 18px; color: var(--cream2); text-decoration: none; display: flex; align-items: center; gap: 10px; }
   .footer-note { font-size: 14px; color: rgba(212,196,176,0.45); }
-
+ 
   @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
   .fade-up { opacity: 0; animation: fadeUp 0.65s ease forwards; }
   .fade-up:nth-child(2) { animation-delay: 0.1s; }
   .fade-up:nth-child(3) { animation-delay: 0.2s; }
   .fade-up:nth-child(4) { animation-delay: 0.3s; }
-
+ 
   @media (max-width: 960px) {
     nav { padding: 0 24px; }
     .nav-links { display: none; }
@@ -374,7 +374,7 @@
 </style>
 </head>
 <body>
-
+ 
 <!-- NAV -->
 <nav>
   <div class="nav-inner">
@@ -391,7 +391,7 @@
     </ul>
   </div>
 </nav>
-
+ 
 <!-- HERO -->
 <div class="hero">
   <div class="hero-left">
@@ -426,7 +426,7 @@
     </div>
   </div>
 </div>
-
+ 
 <!-- TESTIMONIALS STRIP -->
 <div class="testimonials-strip">
   <div class="testimonials-strip-inner">
@@ -444,7 +444,7 @@
     </div>
   </div>
 </div>
-
+ 
 <!-- PHILOSOPHY -->
 <div class="philosophy-wrap">
   <div class="philosophy-inner">
@@ -472,7 +472,7 @@
     </div>
   </div>
 </div>
-
+ 
 <!-- PACKAGES -->
 <div class="packages-wrap" id="packages">
   <div class="packages-inner">
@@ -532,7 +532,7 @@
     </div>
   </div>
 </div>
-
+ 
 <!-- CHANNELS -->
 <div class="channels-wrap" id="channels">
   <div class="channels-inner">
@@ -565,7 +565,7 @@
     </div>
   </div>
 </div>
-
+ 
 <!-- PROCESS -->
 <div class="process-wrap" id="process">
   <div class="process-inner">
@@ -642,7 +642,7 @@
     </div>
   </div>
 </div>
-
+ 
 <!-- VOICE EXTRACTION -->
 <div class="voice-wrap" id="voice">
   <div class="voice-inner">
@@ -695,7 +695,7 @@
     </div>
   </div>
 </div>
-
+ 
 <!-- FAQ -->
 <div class="faq-wrap" id="faq">
   <div class="faq-inner">
@@ -705,9 +705,9 @@
       Including the ones marketing and content leaders ask when they're figuring out where this fits.
     </p>
     <div class="faq-list">
-
+ 
       <div class="faq-category">For heads of marketing and content</div>
-
+ 
       <div class="faq-item">
         <button class="faq-trigger" onclick="toggleFaq(this)">
           <span class="faq-q">Would this replace my marketing team or content writer?</span>
@@ -717,7 +717,7 @@
           <p class="faq-a">No, and that's not what this is for. Your marketing team handles strategy, campaigns, and the full go-to-market picture. Your content writer has relationships with the founder and understands context you can't put in a prompt. What the brain does is eliminate the blank page and compress execution time. A writer who used to spend 4 hours on a LinkedIn post now spends 45 minutes. They shift from drafting to editing and quality control. The best writers we've seen use the brain are the ones who already have strong instincts about what "good" looks like.</p>
         </div>
       </div>
-
+ 
       <div class="faq-item">
         <button class="faq-trigger" onclick="toggleFaq(this)">
           <span class="faq-q">Does it work alongside an existing content writer?</span>
@@ -727,7 +727,7 @@
           <p class="faq-a">Yes, and that's the ideal setup. The brain is a tool, not a replacement for judgment. A good content writer becomes the quality control layer on top of it: they know when the output is 80% there and what to do with the remaining 20%. We've seen this setup consistently outperform either the writer alone or the brain alone. You can also build the onboarding of new writers directly into the brain, so new team members ramp in days instead of months.</p>
         </div>
       </div>
-
+ 
       <div class="faq-item">
         <button class="faq-trigger" onclick="toggleFaq(this)">
           <span class="faq-q">We already have an AI content workflow. What does this add?</span>
@@ -737,7 +737,7 @@
           <p class="faq-a">Most AI content workflows are built on generic prompts and hope. What makes the brain different is the corpus: six years of a founder's actual writing, their specific frameworks, the stories they tell on every call, the phrases their team finishes for them. A generic ChatGPT prompt can write a LinkedIn post. It cannot write a post that sounds like it was written by your CEO on their best day. That distinction is the entire business case.</p>
         </div>
       </div>
-
+ 
       <div class="faq-item">
         <button class="faq-trigger" onclick="toggleFaq(this)">
           <span class="faq-q">How do we maintain brand consistency across the output?</span>
@@ -747,7 +747,7 @@
           <p class="faq-a">The Master Voice Prompt is a living document that acts as a brand voice guide embedded directly into every content workflow. It captures tone, vocabulary, structural preferences, what the founder never says, and the three or four signature frameworks they always return to. Every prompt references it. We also build a voice drift check into the monthly management cadence: we audit recent output against the original voice guide and retune the prompts if anything has drifted.</p>
         </div>
       </div>
-
+ 
       <div class="faq-item">
         <button class="faq-trigger" onclick="toggleFaq(this)">
           <span class="faq-q">What does success look like 90 days after the brain is built?</span>
@@ -757,9 +757,9 @@
           <p class="faq-a">Ninety days in, you're typically publishing 3x more content across more channels with the same or less time from the founder. The content is passing the "only they could have written this" test. Pipeline conversations are happening because the right people are finding the founder's LinkedIn. And your content writer, if you have one, has shifted from execution to editorial direction. That's the transition we're building toward from day one.</p>
         </div>
       </div>
-
+ 
       <div class="faq-category" style="border-top:1px solid var(--divider);">For founders</div>
-
+ 
       <div class="faq-item">
         <button class="faq-trigger" onclick="toggleFaq(this)">
           <span class="faq-q">What channels does this work for?</span>
@@ -769,7 +769,7 @@
           <p class="faq-a">LinkedIn, Substack, X, and email are covered out of the box. The brain is built to repurpose: one 45-minute call transcript generates a week of LinkedIn posts, a newsletter edition, and an email sequence. Any channel you want to add gets its own dedicated prompt.</p>
         </div>
       </div>
-
+ 
       <div class="faq-item">
         <button class="faq-trigger" onclick="toggleFaq(this)">
           <span class="faq-q">What does the actual deliverable look like? What am I getting?</span>
@@ -779,7 +779,7 @@
           <p class="faq-a">At the end of the build, you receive a structured Google Drive folder that becomes the permanent home of your content intelligence. Inside it: a Voice Guide document (your tone, vocabulary, signature phrases, what you never say), a Master Voice Prompt file that gets pasted at the top of every AI session, a greatest hits folder of your 20 best pieces that the brain references first, and a full library of your historical content organized by format and date, all exported as clean markdown files rather than PDFs.<br><br>On top of that, you get a set of dedicated prompt files, one per use case: LinkedIn posts, Substack and newsletter, sales email, X threads, content repurposing, long-form. Each prompt file includes the prompt itself, plain-English instructions for how to use it, and two example outputs so anyone on your team can run it without a briefing. There is also a one-page how-to doc for your team and the Zapier automations that keep new content flowing in automatically. Every file is yours. No platform to log into, no subscription to maintain. It all lives in your Drive and works with whatever AI tool you already use.</p>
         </div>
       </div>
-
+ 
       <div class="faq-item">
         <button class="faq-trigger" onclick="toggleFaq(this)">
           <span class="faq-q">Do I need to know how to code or use AI tools?</span>
@@ -789,7 +789,7 @@
           <p class="faq-a">No. The division is clean: you handle the English — the thinking, the stories, the frameworks. Your team (or us) handles infrastructure. The prompts we deliver are copy-paste ready, with usage instructions and example outputs included.</p>
         </div>
       </div>
-
+ 
       <div class="faq-item">
         <button class="faq-trigger" onclick="toggleFaq(this)">
           <span class="faq-q">Who owns everything when we're done?</span>
@@ -799,7 +799,7 @@
           <p class="faq-a">You do, 100%. Every prompt file, every markdown doc, every Drive folder is yours. We're building your infrastructure, not creating dependency on ours. If you want to take it fully internal the day we hand it off, that's completely fine with us.</p>
         </div>
       </div>
-
+ 
       <div class="faq-item">
         <button class="faq-trigger" onclick="toggleFaq(this)">
           <span class="faq-q">How long does the build take?</span>
@@ -809,7 +809,7 @@
           <p class="faq-a">The interview series and historical audit take 3–4 weeks. The pipeline setup is one week. Prompt writing is 3–4 weeks. Total: 8–10 weeks for a lean build, up to 6 months for a comprehensive engagement with a large content library.</p>
         </div>
       </div>
-
+ 
       <div class="faq-item">
         <button class="faq-trigger" onclick="toggleFaq(this)">
           <span class="faq-q">What's the actual time commitment on my end?</span>
@@ -819,7 +819,7 @@
           <p class="faq-a">Heavy upfront, light ongoing. The four interview sessions (about 6 hours total) are the biggest ask. After that: 30 minutes every two weeks to review content and one monthly strategy call. We do the rest.</p>
         </div>
       </div>
-
+ 
       <div class="faq-item">
         <button class="faq-trigger" onclick="toggleFaq(this)">
           <span class="faq-q">Will you replace yourself?</span>
@@ -829,11 +829,11 @@
           <p class="faq-a">Honestly, yes. That's why we charge what we charge for the build. And 9 times out of 10, clients still want us after, because managing something well is different from building it. The doing goes down. The thinking stays irreplaceable.</p>
         </div>
       </div>
-
+ 
     </div>
   </div>
 </div>
-
+ 
 <!-- CTA -->
 <div class="cta-wrap" id="contact">
   <div class="cta-inner">
@@ -851,7 +851,7 @@
     </p>
   </div>
 </div>
-
+ 
 <footer>
   <a href="#" class="footer-logo">
     <div class="nav-mark"><span>ADJ</span></div>
@@ -859,7 +859,7 @@
   </a>
   <div class="footer-note">© 2026 ADJ Strategies · Tel Aviv / New York · <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="d0b1beb4a2b5a790b1b4baa3a4a2b1a4b5b7b9b5a3feb3bfbd">[email&#160;protected]</a></div>
 </footer>
-
+ 
 <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
   function toggleFaq(trigger) {
     const item = trigger.closest('.faq-item');
